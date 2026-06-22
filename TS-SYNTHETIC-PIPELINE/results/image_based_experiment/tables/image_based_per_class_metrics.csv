@@ -1,0 +1,6 @@
+fault,precision,recall,f1_score,support
+normal,1.0,1.0,1.0,10
+bearing_wear,1.0,1.0,1.0,10
+cavitation,1.0,1.0,1.0,10
+overheating,1.0,1.0,1.0,10
+blockage,1.0,1.0,1.0,10

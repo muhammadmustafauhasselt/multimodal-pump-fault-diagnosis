@@ -1,0 +1,5 @@
+method,samples,accuracy,macro_precision,macro_recall,macro_f1
+Gemini_Text_TimeSeries,50,0.22,0.21333333333333332,0.22000000000000003,0.21636363636363637
+OpenAI_Text_TimeSeries,50,0.48,0.4743311036789297,0.48,0.4413702239789196
+ChatTS_Raw_TimeSeries,50,0.76,0.7865384615384615,0.76,0.7623188405797101
+OpenAI_Image_TimeSeries,50,1.0,1.0,1.0,1.0

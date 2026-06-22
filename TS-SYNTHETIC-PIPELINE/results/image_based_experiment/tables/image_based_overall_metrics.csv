@@ -1,0 +1,2 @@
+model,samples,accuracy,macro_precision,macro_recall,macro_f1
+OpenAI_Image_Based,50,1.0,1.0,1.0,1.0

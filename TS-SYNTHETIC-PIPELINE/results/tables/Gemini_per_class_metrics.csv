@@ -1,0 +1,6 @@
+model,fault,precision,recall,f1_score,support
+Gemini,normal,0.16666666666666666,0.2,0.18181818181818182,10
+Gemini,bearing_wear,0.4,0.4,0.4,10
+Gemini,cavitation,0.0,0.0,0.0,10
+Gemini,overheating,0.4,0.4,0.4,10
+Gemini,blockage,0.1,0.1,0.1,10

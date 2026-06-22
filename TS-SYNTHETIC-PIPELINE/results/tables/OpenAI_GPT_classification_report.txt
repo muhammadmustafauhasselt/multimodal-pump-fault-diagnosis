@@ -1,0 +1,11 @@
+              precision    recall  f1-score   support
+
+      normal       0.30      0.70      0.42        10
+bearing_wear       0.69      0.90      0.78        10
+  cavitation       0.00      0.00      0.00        10
+ overheating       1.00      0.50      0.67        10
+    blockage       0.38      0.30      0.33        10
+
+    accuracy                           0.48        50
+   macro avg       0.47      0.48      0.44        50
+weighted avg       0.47      0.48      0.44        50

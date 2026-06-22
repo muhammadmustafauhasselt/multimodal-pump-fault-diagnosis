@@ -1,0 +1,6 @@
+,pred_normal,pred_bearing_wear,pred_cavitation,pred_overheating,pred_blockage
+actual_normal,2,2,2,3,1
+actual_bearing_wear,1,4,2,3,0
+actual_cavitation,3,0,0,0,7
+actual_overheating,2,3,0,4,1
+actual_blockage,4,1,4,0,1

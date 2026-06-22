@@ -1,0 +1,6 @@
+HF_TOKEN = ""
+
+MODEL_NAME = "Qwen/Qwen2.5-7B-Instruct"
+
+NUM_SAMPLES = 10
+TS_LENGTH = 100

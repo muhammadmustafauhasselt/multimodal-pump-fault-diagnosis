@@ -1,0 +1,6 @@
+model,fault,precision,recall,f1_score,support
+Groq_Llama_3_3_70B,normal,0.38461538461538464,0.5,0.43478260869565216,10
+Groq_Llama_3_3_70B,bearing_wear,0.8,0.8,0.8,10
+Groq_Llama_3_3_70B,cavitation,0.5833333333333334,0.7,0.6363636363636364,10
+Groq_Llama_3_3_70B,overheating,0.8181818181818182,0.9,0.8571428571428571,10
+Groq_Llama_3_3_70B,blockage,0.5,0.2,0.2857142857142857,10

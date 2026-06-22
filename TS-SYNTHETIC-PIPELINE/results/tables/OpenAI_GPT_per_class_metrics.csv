@@ -1,0 +1,6 @@
+model,fault,precision,recall,f1_score,support
+OpenAI_GPT,normal,0.30434782608695654,0.7,0.42424242424242425,10
+OpenAI_GPT,bearing_wear,0.6923076923076923,0.9,0.782608695652174,10
+OpenAI_GPT,cavitation,0.0,0.0,0.0,10
+OpenAI_GPT,overheating,1.0,0.5,0.6666666666666666,10
+OpenAI_GPT,blockage,0.375,0.3,0.3333333333333333,10

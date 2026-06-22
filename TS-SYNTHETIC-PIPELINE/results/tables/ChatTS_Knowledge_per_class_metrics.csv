@@ -1,0 +1,6 @@
+model,fault,precision,recall,f1_score,support
+ChatTS_Knowledge,normal,0.7692307692307693,1.0,0.8695652173913043,10
+ChatTS_Knowledge,bearing_wear,0.5384615384615384,0.7,0.6086956521739131,10
+ChatTS_Knowledge,cavitation,0.875,0.7,0.7777777777777778,10
+ChatTS_Knowledge,overheating,0.875,0.7,0.7777777777777778,10
+ChatTS_Knowledge,blockage,0.875,0.7,0.7777777777777778,10

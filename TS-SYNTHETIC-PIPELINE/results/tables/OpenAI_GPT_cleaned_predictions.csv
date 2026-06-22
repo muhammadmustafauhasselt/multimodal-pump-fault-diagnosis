@@ -1,0 +1,251 @@
+filename,ground_truth,prediction,correct,confidence,reasoning,raw_response
+normal_001.csv,normal,normal,1,0.95,All sensor values are stable or show only minor changes within normal operating ranges. No patterns match the defined fault signatures.,"{
+    ""fault"": ""normal"",
+    ""confidence"": 0.95,
+    ""reasoning"": ""All sensor values are stable or show only minor changes within normal operating ranges. No patterns match the defined fault signatures.""
+}"
+blockage_001.csv,blockage,normal,0,0.95,"All sensor values are relatively stable with only minor changes; no patterns match the defined fault signatures such as significant temperature rise, vibration increase, pressure drop, or flow rate decrease.","{
+    ""fault"": ""normal"",
+    ""confidence"": 0.95,
+    ""reasoning"": ""All sensor values are relatively stable with only minor changes; no patterns match the defined fault signatures such as significant temperature rise, vibration increase, pressure drop, or flow rate decrease.""
+}"
+bearing_wear_001.csv,bearing_wear,bearing_wear,1,0.85,"Temperature increased by 31.34%, vibration increased by 399.81%, and current increased by 23.14%. These trends match bearing wear: gradual increases in temperature, vibration, and current, while other parameters remain relatively stable.","{
+    ""fault"": ""bearing_wear"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""Temperature increased by 31.34%, vibration increased by 399.81%, and current increased by 23.14%. These trends match bearing wear: gradual increases in temperature, vibration, and current, while other parameters remain relatively stable.""
+}"
+blockage_002.csv,blockage,normal,0,0.95,All sensor values are relatively stable with minor fluctuations within normal operating ranges. No sensor shows the characteristic trends or combinations associated with specific faults.,"{
+    ""fault"": ""normal"",
+    ""confidence"": 0.95,
+    ""reasoning"": ""All sensor values are relatively stable with minor fluctuations within normal operating ranges. No sensor shows the characteristic trends or combinations associated with specific faults.""
+}"
+overheating_001.csv,overheating,overheating,1,0.85,"Temperature increased rapidly by 51.79% (from 63.93 to 97.04), and current increased by 19.62%. These are strong indicators of overheating. Other fault signatures are not fully matched.","{
+    ""fault"": ""overheating"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""Temperature increased rapidly by 51.79% (from 63.93 to 97.04), and current increased by 19.62%. These are strong indicators of overheating. Other fault signatures are not fully matched.""
+}"
+overheating_002.csv,overheating,normal,0,0.95,"All sensor values are relatively stable with only minor changes. Temperature increases moderately but not rapidly, vibration and current both decrease, and there are no significant drops or oscillations in pressure or flow rate. No fault pattern matches the observed trends.","{
+    ""fault"": ""normal"",
+    ""confidence"": 0.95,
+    ""reasoning"": ""All sensor values are relatively stable with only minor changes. Temperature increases moderately but not rapidly, vibration and current both decrease, and there are no significant drops or oscillations in pressure or flow rate. No fault pattern matches the observed trends.""
+}"
+normal_002.csv,normal,blockage,0,0.85,"Flow rate is decreasing (-5.67%), pressure is dropping at the start but ends higher, and current is increasing (3.57%). The combination of decreasing flow rate and increasing current strongly suggests blockage, even though pressure ends higher, which could be due to partial or intermittent blockage.","{
+    ""fault"": ""blockage"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""Flow rate is decreasing (-5.67%), pressure is dropping at the start but ends higher, and current is increasing (3.57%). The combination of decreasing flow rate and increasing current strongly suggests blockage, even though pressure ends higher, which could be due to partial or intermittent blockage.""
+}"
+cavitation_001.csv,cavitation,blockage,0,0.85,"Flow rate is decreasing (-1.65%), pressure is dropping at times (min=35.451, end is only slightly higher than start), and current is significantly increasing (+21.10%), which matches the blockage fault pattern.","{
+    ""fault"": ""blockage"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""Flow rate is decreasing (-1.65%), pressure is dropping at times (min=35.451, end is only slightly higher than start), and current is significantly increasing (+21.10%), which matches the blockage fault pattern.""
+}"
+normal_003.csv,normal,normal,1,0.95,All sensor values are stable or show minor fluctuations within normal operating ranges. No patterns match the defined fault signatures.,"{
+    ""fault"": ""normal"",
+    ""confidence"": 0.95,
+    ""reasoning"": ""All sensor values are stable or show minor fluctuations within normal operating ranges. No patterns match the defined fault signatures.""
+}"
+bearing_wear_002.csv,bearing_wear,bearing_wear,1,0.85,"Temperature increased significantly (35.34%), vibration increased substantially (484.45%), and current increased slightly (4.85%). These trends match the definition of bearing wear, where temperature and vibration slowly increase and current rises slightly. Other fault signatures (cavitation, overheating, blockage) are not supported by the data.","{
+    ""fault"": ""bearing_wear"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""Temperature increased significantly (35.34%), vibration increased substantially (484.45%), and current increased slightly (4.85%). These trends match the definition of bearing wear, where temperature and vibration slowly increase and current rises slightly. Other fault signatures (cavitation, overheating, blockage) are not supported by the data.""
+}"
+bearing_wear_003.csv,bearing_wear,normal,0,0.95,"All sensor values are relatively stable with only minor changes. Temperature and vibration increase moderately but not rapidly, current actually decreases, and there are no significant drops or oscillations in pressure or flow rate. No clear pattern matches any specific fault.","{
+    ""fault"": ""normal"",
+    ""confidence"": 0.95,
+    ""reasoning"": ""All sensor values are relatively stable with only minor changes. Temperature and vibration increase moderately but not rapidly, current actually decreases, and there are no significant drops or oscillations in pressure or flow rate. No clear pattern matches any specific fault.""
+}"
+overheating_003.csv,overheating,overheating,1,0.85,"Temperature increased rapidly by 41.06 units (69.84%), which is a strong indicator of overheating. Current decreased, not increased, but the dominant and rapid temperature rise outweighs this. Other faults do not match the sensor trends.","{
+    ""fault"": ""overheating"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""Temperature increased rapidly by 41.06 units (69.84%), which is a strong indicator of overheating. Current decreased, not increased, but the dominant and rapid temperature rise outweighs this. Other faults do not match the sensor trends.""
+}"
+bearing_wear_004.csv,bearing_wear,bearing_wear,1,0.85,"Temperature is increasing moderately (29.5%), vibration is increasing significantly (413%), and current is slightly increasing (9.23%). These trends match the definition of bearing wear, where temperature and vibration rise gradually and current increases slightly. Other fault signatures (such as rapid temperature rise, pressure/flow oscillations, or sharp drops) are not present.","{
+    ""fault"": ""bearing_wear"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""Temperature is increasing moderately (29.5%), vibration is increasing significantly (413%), and current is slightly increasing (9.23%). These trends match the definition of bearing wear, where temperature and vibration rise gradually and current increases slightly. Other fault signatures (such as rapid temperature rise, pressure/flow oscillations, or sharp drops) are not present.""
+}"
+bearing_wear_005.csv,bearing_wear,bearing_wear,1,0.85,"Temperature increased significantly (32.98%), vibration increased substantially (287.46%), and current increased slightly (2.60%). These trends match the definition of bearing wear, where temperature and vibration slowly increase and current rises slightly. Other fault signatures (cavitation, overheating, blockage) are not supported by the data.","{
+    ""fault"": ""bearing_wear"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""Temperature increased significantly (32.98%), vibration increased substantially (287.46%), and current increased slightly (2.60%). These trends match the definition of bearing wear, where temperature and vibration slowly increase and current rises slightly. Other fault signatures (cavitation, overheating, blockage) are not supported by the data.""
+}"
+overheating_004.csv,overheating,overheating,1,0.85,"Temperature increased rapidly by 43.2 (73.74%), and current also increased by 4.55%. These are strong indicators of overheating, while other fault signatures are less consistent with the sensor data.","{
+    ""fault"": ""overheating"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""Temperature increased rapidly by 43.2 (73.74%), and current also increased by 4.55%. These are strong indicators of overheating, while other fault signatures are less consistent with the sensor data.""
+}"
+overheating_005.csv,overheating,overheating,1,0.85,"Temperature increased rapidly by 73.07% (from 58.46 to 101.18), and current increased by 13.01%. These are strong indicators of overheating, while other fault signatures are not present.","{
+    ""fault"": ""overheating"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""Temperature increased rapidly by 73.07% (from 58.46 to 101.18), and current increased by 13.01%. These are strong indicators of overheating, while other fault signatures are not present.""
+}"
+overheating_006.csv,overheating,bearing_wear,0,0.85,"Temperature shows a significant increase (67.11%), vibration is slowly increasing (10.56%), and current is slightly increasing (0.86%). These trends match the definition of bearing wear. Other fault signatures such as rapid temperature rise, pressure/flow oscillations, or sharp current increases are not present.","{
+    ""fault"": ""bearing_wear"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""Temperature shows a significant increase (67.11%), vibration is slowly increasing (10.56%), and current is slightly increasing (0.86%). These trends match the definition of bearing wear. Other fault signatures such as rapid temperature rise, pressure/flow oscillations, or sharp current increases are not present.""
+}"
+bearing_wear_006.csv,bearing_wear,bearing_wear,1,0.85,"Temperature is increasing moderately (31.28%), vibration is increasing significantly (268.33%), and current is slightly increasing (20.70%). These trends match the definition of bearing wear, where temperature and vibration rise gradually and current increases slightly. Other fault signatures (such as rapid temperature rise, pressure oscillations, or sharp flow drops) are not present.","{
+    ""fault"": ""bearing_wear"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""Temperature is increasing moderately (31.28%), vibration is increasing significantly (268.33%), and current is slightly increasing (20.70%). These trends match the definition of bearing wear, where temperature and vibration rise gradually and current increases slightly. Other fault signatures (such as rapid temperature rise, pressure oscillations, or sharp flow drops) are not present.""
+}"
+blockage_003.csv,blockage,blockage,1,0.85,"Flow rate is decreasing (-0.69%), pressure is dropping (-2.91%), and current is increasing significantly (+19.21%), which matches the blockage fault definition. Other faults do not fit the observed sensor trends.","{
+    ""fault"": ""blockage"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""Flow rate is decreasing (-0.69%), pressure is dropping (-2.91%), and current is increasing significantly (+19.21%), which matches the blockage fault definition. Other faults do not fit the observed sensor trends.""
+}"
+normal_004.csv,normal,normal,1,0.98,All sensor values are stable with minor fluctuations within normal operating ranges. No patterns match the defined fault signatures.,"{
+    ""fault"": ""normal"",
+    ""confidence"": 0.98,
+    ""reasoning"": ""All sensor values are stable with minor fluctuations within normal operating ranges. No patterns match the defined fault signatures.""
+}"
+normal_005.csv,normal,normal,1,0.98,"All sensor readings are stable with minimal changes and within expected ranges. No patterns indicative of bearing wear, cavitation, overheating, or blockage are present.","{
+    ""fault"": ""normal"",
+    ""confidence"": 0.98,
+    ""reasoning"": ""All sensor readings are stable with minimal changes and within expected ranges. No patterns indicative of bearing wear, cavitation, overheating, or blockage are present.""
+}"
+normal_006.csv,normal,blockage,0,0.85,"Flow rate is stable (slightly increasing), but pressure is dropping significantly (-6.5%) and current is increasing sharply (+21.78%). This combination most closely matches blockage, where pressure drops and current rises due to increased load, even if flow rate is not yet decreasing.","{
+    ""fault"": ""blockage"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""Flow rate is stable (slightly increasing), but pressure is dropping significantly (-6.5%) and current is increasing sharply (+21.78%). This combination most closely matches blockage, where pressure drops and current rises due to increased load, even if flow rate is not yet decreasing.""
+}"
+normal_007.csv,normal,normal,1,0.95,All sensor values are stable or show only minor changes within normal operating ranges. No patterns match the defined fault signatures.,"{
+    ""fault"": ""normal"",
+    ""confidence"": 0.95,
+    ""reasoning"": ""All sensor values are stable or show only minor changes within normal operating ranges. No patterns match the defined fault signatures.""
+}"
+blockage_004.csv,blockage,normal,0,0.95,All sensor values are relatively stable with only minor changes within normal operating ranges. No significant trends or abnormal patterns indicative of specific faults are present.,"{
+    ""fault"": ""normal"",
+    ""confidence"": 0.95,
+    ""reasoning"": ""All sensor values are relatively stable with only minor changes within normal operating ranges. No significant trends or abnormal patterns indicative of specific faults are present.""
+}"
+cavitation_002.csv,cavitation,bearing_wear,0,0.7,"Vibration increased significantly (107.97%), which is characteristic of bearing wear. Temperature and current both decreased slightly, not matching classic bearing wear, but the strong vibration trend suggests early or partial bearing wear. Other fault signatures (cavitation, overheating, blockage) are not supported by the data.","{
+    ""fault"": ""bearing_wear"",
+    ""confidence"": 0.7,
+    ""reasoning"": ""Vibration increased significantly (107.97%), which is characteristic of bearing wear. Temperature and current both decreased slightly, not matching classic bearing wear, but the strong vibration trend suggests early or partial bearing wear. Other fault signatures (cavitation, overheating, blockage) are not supported by the data.""
+}"
+cavitation_003.csv,cavitation,normal,0,0.95,"Sensor values show only minor changes within expected ranges. No significant increases in temperature, vibration, or current. Pressure and flow rate decrease slightly but not enough to indicate cavitation or blockage. All sensors are relatively stable.","{
+    ""fault"": ""normal"",
+    ""confidence"": 0.95,
+    ""reasoning"": ""Sensor values show only minor changes within expected ranges. No significant increases in temperature, vibration, or current. Pressure and flow rate decrease slightly but not enough to indicate cavitation or blockage. All sensors are relatively stable.""
+}"
+blockage_005.csv,blockage,normal,0,0.95,All sensor values are relatively stable with only minor changes within normal operating ranges. No significant trends or abnormal patterns indicative of specific faults are present.,"{
+    ""fault"": ""normal"",
+    ""confidence"": 0.95,
+    ""reasoning"": ""All sensor values are relatively stable with only minor changes within normal operating ranges. No significant trends or abnormal patterns indicative of specific faults are present.""
+}"
+blockage_006.csv,blockage,normal,0,0.95,"All sensor readings are stable with only minor changes within normal operating ranges. No patterns indicative of bearing wear, cavitation, overheating, or blockage are present.","{
+    ""fault"": ""normal"",
+    ""confidence"": 0.95,
+    ""reasoning"": ""All sensor readings are stable with only minor changes within normal operating ranges. No patterns indicative of bearing wear, cavitation, overheating, or blockage are present.""
+}"
+normal_008.csv,normal,normal,1,0.98,"All sensor values are stable or show minor, non-fault-indicative changes. No significant increases in temperature, vibration, or current; flow rate and pressure are stable or slightly increasing. No patterns match defined faults.","{
+    ""fault"": ""normal"",
+    ""confidence"": 0.98,
+    ""reasoning"": ""All sensor values are stable or show minor, non-fault-indicative changes. No significant increases in temperature, vibration, or current; flow rate and pressure are stable or slightly increasing. No patterns match defined faults.""
+}"
+bearing_wear_007.csv,bearing_wear,bearing_wear,1,0.85,"Temperature increased significantly (37.46%), vibration increased substantially (495.82%), and current showed a slight decrease (-3.00%). The pattern of rising temperature and vibration aligns with bearing wear, though the current did not increase as expected, which slightly lowers confidence.","{
+    ""fault"": ""bearing_wear"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""Temperature increased significantly (37.46%), vibration increased substantially (495.82%), and current showed a slight decrease (-3.00%). The pattern of rising temperature and vibration aligns with bearing wear, though the current did not increase as expected, which slightly lowers confidence.""
+}"
+blockage_007.csv,blockage,normal,0,0.95,"All sensor readings are stable or within normal variation. Temperature and vibration changes are minimal, pressure and flow_rate are not showing fault patterns, and current is decreasing rather than increasing. No combination of sensor trends matches any defined fault.","{
+    ""fault"": ""normal"",
+    ""confidence"": 0.95,
+    ""reasoning"": ""All sensor readings are stable or within normal variation. Temperature and vibration changes are minimal, pressure and flow_rate are not showing fault patterns, and current is decreasing rather than increasing. No combination of sensor trends matches any defined fault.""
+}"
+cavitation_004.csv,cavitation,normal,0,0.95,"Sensor readings are generally stable: temperature shows a moderate increase but not rapid, vibration and current are decreasing, pressure and flow_rate changes do not match fault patterns, and no sensor shows the characteristic trends of defined faults.","{
+    ""fault"": ""normal"",
+    ""confidence"": 0.95,
+    ""reasoning"": ""Sensor readings are generally stable: temperature shows a moderate increase but not rapid, vibration and current are decreasing, pressure and flow_rate changes do not match fault patterns, and no sensor shows the characteristic trends of defined faults.""
+}"
+normal_009.csv,normal,blockage,0,0.85,"Flow rate is decreasing (-4.16%), pressure is dropping (-3.12%), and current is increasing significantly (+18.06%), which matches the blockage fault definition.","{
+    ""fault"": ""blockage"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""Flow rate is decreasing (-4.16%), pressure is dropping (-3.12%), and current is increasing significantly (+18.06%), which matches the blockage fault definition.""
+}"
+overheating_007.csv,overheating,normal,0,0.9,"Most sensor values are stable or show only minor changes. Temperature increases but not rapidly, vibration and current decrease, and pressure and flow rate are relatively stable. No pattern matches the defined faults.","{
+    ""fault"": ""normal"",
+    ""confidence"": 0.9,
+    ""reasoning"": ""Most sensor values are stable or show only minor changes. Temperature increases but not rapidly, vibration and current decrease, and pressure and flow rate are relatively stable. No pattern matches the defined faults.""
+}"
+overheating_008.csv,overheating,overheating,1,0.85,"Temperature increased rapidly by 42.13 units (73.99%), and current also increased by 11.66%. These are strong indicators of overheating, while other fault signatures are not present.","{
+    ""fault"": ""overheating"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""Temperature increased rapidly by 42.13 units (73.99%), and current also increased by 11.66%. These are strong indicators of overheating, while other fault signatures are not present.""
+}"
+overheating_009.csv,overheating,cavitation,0,0.8,"Flow rate and pressure are both decreasing, and vibration shows a moderate increase with some variability (std=0.301). These patterns are consistent with cavitation, where pressure drops, flow rate decreases, and vibration can spike or increase due to vapor bubble collapse.","{
+    ""fault"": ""cavitation"",
+    ""confidence"": 0.8,
+    ""reasoning"": ""Flow rate and pressure are both decreasing, and vibration shows a moderate increase with some variability (std=0.301). These patterns are consistent with cavitation, where pressure drops, flow rate decreases, and vibration can spike or increase due to vapor bubble collapse.""
+}"
+normal_010.csv,normal,normal,1,0.95,All sensor values are stable with only minor fluctuations within normal operating ranges. No significant trends or abnormal patterns indicative of specific faults are present.,"{
+    ""fault"": ""normal"",
+    ""confidence"": 0.95,
+    ""reasoning"": ""All sensor values are stable with only minor fluctuations within normal operating ranges. No significant trends or abnormal patterns indicative of specific faults are present.""
+}"
+cavitation_005.csv,cavitation,normal,0,0.95,"All sensor values are stable or show minor changes within normal operating ranges. No patterns match the defined fault signatures: temperature and current are decreasing, vibration is decreasing, pressure and flow rate are stable, and no rapid or oscillatory changes are observed.","{
+    ""fault"": ""normal"",
+    ""confidence"": 0.95,
+    ""reasoning"": ""All sensor values are stable or show minor changes within normal operating ranges. No patterns match the defined fault signatures: temperature and current are decreasing, vibration is decreasing, pressure and flow rate are stable, and no rapid or oscillatory changes are observed.""
+}"
+overheating_010.csv,overheating,bearing_wear,0,0.85,"Temperature shows a significant increase (81.81%), vibration is slowly increasing (56.58%), and current is slightly increasing (2.35%). These trends match the definition of bearing wear. Other fault signatures such as rapid temperature rise, pressure/flow drops, or strong vibration spikes are not present.","{
+    ""fault"": ""bearing_wear"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""Temperature shows a significant increase (81.81%), vibration is slowly increasing (56.58%), and current is slightly increasing (2.35%). These trends match the definition of bearing wear. Other fault signatures such as rapid temperature rise, pressure/flow drops, or strong vibration spikes are not present.""
+}"
+blockage_008.csv,blockage,normal,0,0.95,"All sensor values are stable or show minor fluctuations within normal operating ranges. No patterns match the defined fault signatures: temperature and vibration are not increasing, pressure and flow rate are stable, and current is decreasing rather than increasing.","{
+    ""fault"": ""normal"",
+    ""confidence"": 0.95,
+    ""reasoning"": ""All sensor values are stable or show minor fluctuations within normal operating ranges. No patterns match the defined fault signatures: temperature and vibration are not increasing, pressure and flow rate are stable, and current is decreasing rather than increasing.""
+}"
+cavitation_006.csv,cavitation,normal,0,0.95,All sensor readings are relatively stable with minor fluctuations within normal operating ranges. No patterns match the defined fault signatures.,"{
+    ""fault"": ""normal"",
+    ""confidence"": 0.95,
+    ""reasoning"": ""All sensor readings are relatively stable with minor fluctuations within normal operating ranges. No patterns match the defined fault signatures.""
+}"
+bearing_wear_008.csv,bearing_wear,bearing_wear,1,0.85,"Temperature is increasing moderately (25.31%), vibration is increasing significantly (287.10%), and current is slightly increasing (3.09%). These trends match the definition of bearing wear, where temperature and vibration rise gradually and current increases slightly. Other faults such as cavitation, overheating, or blockage do not fit the observed sensor patterns.","{
+    ""fault"": ""bearing_wear"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""Temperature is increasing moderately (25.31%), vibration is increasing significantly (287.10%), and current is slightly increasing (3.09%). These trends match the definition of bearing wear, where temperature and vibration rise gradually and current increases slightly. Other faults such as cavitation, overheating, or blockage do not fit the observed sensor patterns.""
+}"
+cavitation_007.csv,cavitation,normal,0,0.95,"All sensor values are relatively stable with minor fluctuations. Temperature increased moderately but not rapidly, vibration decreased, pressure and flow rate dropped slightly, and current decreased. No sensor pattern matches the defined faults.","{
+    ""fault"": ""normal"",
+    ""confidence"": 0.95,
+    ""reasoning"": ""All sensor values are relatively stable with minor fluctuations. Temperature increased moderately but not rapidly, vibration decreased, pressure and flow rate dropped slightly, and current decreased. No sensor pattern matches the defined faults.""
+}"
+cavitation_008.csv,cavitation,blockage,0,0.85,"There is a significant pressure drop (-12.68%), a decrease in flow rate (-1.13%), and a notable increase in current (+12.42%), which matches the blockage fault definition. Other faults do not fit the observed sensor trends as closely.","{
+    ""fault"": ""blockage"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""There is a significant pressure drop (-12.68%), a decrease in flow rate (-1.13%), and a notable increase in current (+12.42%), which matches the blockage fault definition. Other faults do not fit the observed sensor trends as closely.""
+}"
+blockage_009.csv,blockage,blockage,1,0.8,"Current increased significantly (47.09%), which is typical for blockage. However, flow_rate and pressure did not decrease as expected, but their changes are minimal. The large current increase is most consistent with blockage among the listed faults.","{
+    ""fault"": ""blockage"",
+    ""confidence"": 0.8,
+    ""reasoning"": ""Current increased significantly (47.09%), which is typical for blockage. However, flow_rate and pressure did not decrease as expected, but their changes are minimal. The large current increase is most consistent with blockage among the listed faults.""
+}"
+blockage_010.csv,blockage,blockage,1,0.85,"Flow rate and pressure both decreased significantly (-4.59% and -9.80% respectively), and current increased by 5.05%. This matches the blockage pattern: flow_rate decreasing, pressure dropping, and current increasing. Other fault signatures are not as well matched.","{
+    ""fault"": ""blockage"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""Flow rate and pressure both decreased significantly (-4.59% and -9.80% respectively), and current increased by 5.05%. This matches the blockage pattern: flow_rate decreasing, pressure dropping, and current increasing. Other fault signatures are not as well matched.""
+}"
+cavitation_009.csv,cavitation,bearing_wear,0,0.85,"Temperature is increasing (3.43%), vibration is increasing significantly (44.51%), and current is slightly decreasing but remains close to stable. These trends most closely match bearing wear, where temperature and vibration rise gradually.","{
+    ""fault"": ""bearing_wear"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""Temperature is increasing (3.43%), vibration is increasing significantly (44.51%), and current is slightly decreasing but remains close to stable. These trends most closely match bearing wear, where temperature and vibration rise gradually.""
+}"
+bearing_wear_009.csv,bearing_wear,bearing_wear,1,0.85,"Temperature is increasing moderately (38%), vibration is increasing significantly (302%), and current is slightly increasing (1.5%). These trends match the definition of bearing wear, where temperature and vibration slowly increase and current rises slightly. Other fault signatures (cavitation, overheating, blockage) are not strongly supported by the data.","{
+    ""fault"": ""bearing_wear"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""Temperature is increasing moderately (38%), vibration is increasing significantly (302%), and current is slightly increasing (1.5%). These trends match the definition of bearing wear, where temperature and vibration slowly increase and current rises slightly. Other fault signatures (cavitation, overheating, blockage) are not strongly supported by the data.""
+}"
+cavitation_010.csv,cavitation,normal,0,0.95,"All sensor values are relatively stable with only minor changes. No sensor shows the characteristic trends or abnormal fluctuations associated with any specific fault (e.g., no rapid temperature rise, no vibration increase, no significant pressure or flow drop, and current is decreasing).","{
+    ""fault"": ""normal"",
+    ""confidence"": 0.95,
+    ""reasoning"": ""All sensor values are relatively stable with only minor changes. No sensor shows the characteristic trends or abnormal fluctuations associated with any specific fault (e.g., no rapid temperature rise, no vibration increase, no significant pressure or flow drop, and current is decreasing).""
+}"
+bearing_wear_010.csv,bearing_wear,bearing_wear,1,0.85,"Temperature increased significantly (28.42%), vibration increased sharply (427.72%), and current slightly decreased (-8.36%). The strong rise in temperature and vibration aligns with bearing wear, though the current did not increase as expected, it did not drop drastically. Other fault signatures do not match the sensor trends.","{
+    ""fault"": ""bearing_wear"",
+    ""confidence"": 0.85,
+    ""reasoning"": ""Temperature increased significantly (28.42%), vibration increased sharply (427.72%), and current slightly decreased (-8.36%). The strong rise in temperature and vibration aligns with bearing wear, though the current did not increase as expected, it did not drop drastically. Other fault signatures do not match the sensor trends.""
+}"

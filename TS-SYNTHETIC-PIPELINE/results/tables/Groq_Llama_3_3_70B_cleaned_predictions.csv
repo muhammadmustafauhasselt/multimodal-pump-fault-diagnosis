@@ -1,0 +1,251 @@
+filename,ground_truth,prediction,correct,confidence,reasoning,raw_response
+normal_001.csv,normal,cavitation,0,0,"pressure is dropping and oscillating (7.7% decrease), which is a key indicator of cavitation, and despite some other sensor fluctuations, this symptom is most closely aligned with cavitation","{
+  ""fault"": ""cavitation"",
+  ""confidence"": 0,
+  ""reasoning"": ""pressure is dropping and oscillating (7.7% decrease), which is a key indicator of cavitation, and despite some other sensor fluctuations, this symptom is most closely aligned with cavitation""
+}"
+blockage_001.csv,blockage,normal,0,0,"all sensor readings are relatively stable, with no significant indicators of bearing wear, cavitation, overheating, or blockage","{
+  ""fault"": ""normal"",
+  ""confidence"": 0,
+  ""reasoning"": ""all sensor readings are relatively stable, with no significant indicators of bearing wear, cavitation, overheating, or blockage""
+}"
+bearing_wear_001.csv,bearing_wear,bearing_wear,1,0,"temperature and vibration are increasing, and current is slightly increasing, which are indicative of bearing wear","{
+  ""fault"": ""bearing_wear"",
+  ""confidence"": 0,
+  ""reasoning"": ""temperature and vibration are increasing, and current is slightly increasing, which are indicative of bearing wear""
+}"
+blockage_002.csv,blockage,normal,0,0,"All sensor readings are stable, with no significant increases in temperature, vibration, or current, and no drops in pressure or flow rate, indicating normal pump operation.","{
+  ""fault"": ""normal"",
+  ""confidence"": 0,
+  ""reasoning"": ""All sensor readings are stable, with no significant increases in temperature, vibration, or current, and no drops in pressure or flow rate, indicating normal pump operation.""
+}"
+overheating_001.csv,overheating,overheating,1,0,temperature rapidly increasing with a 51.79% change and current increasing with a 19.62% change,"{
+  ""fault"": ""overheating"",
+  ""confidence"": 0,
+  ""reasoning"": ""temperature rapidly increasing with a 51.79% change and current increasing with a 19.62% change""
+}"
+overheating_002.csv,overheating,overheating,1,0,temperature rapidly increasing by 55.34% with a high standard deviation,"{
+  ""fault"": ""overheating"",
+  ""confidence"": 0,
+  ""reasoning"": ""temperature rapidly increasing by 55.34% with a high standard deviation""
+}"
+normal_002.csv,normal,blockage,0,0,"flow_rate is decreasing, pressure is increasing but given the other parameters, a blockage is more likely as current is increasing and vibration is not the main symptom","{
+  ""fault"": ""blockage"",
+  ""confidence"": 0,
+  ""reasoning"": ""flow_rate is decreasing, pressure is increasing but given the other parameters, a blockage is more likely as current is increasing and vibration is not the main symptom""
+}"
+cavitation_001.csv,cavitation,normal,0,0,"all sensor readings are relatively stable, with no significant increases in temperature, vibration, or current, and no significant drops in pressure or flow rate","{
+  ""fault"": ""normal"",
+  ""confidence"": 0,
+  ""reasoning"": ""all sensor readings are relatively stable, with no significant increases in temperature, vibration, or current, and no significant drops in pressure or flow rate""
+}"
+normal_003.csv,normal,normal,1,0,"All sensor readings are stable, with no significant increases in temperature, vibration, or current, and no drops in pressure or flow rate.","{
+  ""fault"": ""normal"",
+  ""confidence"": 0,
+  ""reasoning"": ""All sensor readings are stable, with no significant increases in temperature, vibration, or current, and no drops in pressure or flow rate.""
+}"
+bearing_wear_002.csv,bearing_wear,bearing_wear,1,0,"temperature and vibration are increasing, which are indicative of bearing wear, while other sensor readings do not strongly suggest alternative faults","{
+  ""fault"": ""bearing_wear"",
+  ""confidence"": 0,
+  ""reasoning"": ""temperature and vibration are increasing, which are indicative of bearing wear, while other sensor readings do not strongly suggest alternative faults""
+}"
+bearing_wear_003.csv,bearing_wear,bearing_wear,1,0,"temperature and vibration are increasing, which are indicative of bearing wear, while other symptoms do not strongly suggest alternative faults","{
+  ""fault"": ""bearing_wear"",
+  ""confidence"": 0,
+  ""reasoning"": ""temperature and vibration are increasing, which are indicative of bearing wear, while other symptoms do not strongly suggest alternative faults""
+}"
+overheating_003.csv,overheating,overheating,1,0,temperature rapidly increasing by 69.84% with a high standard deviation,"{
+  ""fault"": ""overheating"",
+  ""confidence"": 0,
+  ""reasoning"": ""temperature rapidly increasing by 69.84% with a high standard deviation""
+}"
+bearing_wear_004.csv,bearing_wear,bearing_wear,1,0,"temperature and vibration are increasing, and current is slightly increasing, which are indicative of bearing wear","{
+  ""fault"": ""bearing_wear"",
+  ""confidence"": 0,
+  ""reasoning"": ""temperature and vibration are increasing, and current is slightly increasing, which are indicative of bearing wear""
+}"
+bearing_wear_005.csv,bearing_wear,bearing_wear,1,0,"temperature and vibration are increasing, and current is slightly increasing, which are indicative of bearing wear","{
+  ""fault"": ""bearing_wear"",
+  ""confidence"": 0,
+  ""reasoning"": ""temperature and vibration are increasing, and current is slightly increasing, which are indicative of bearing wear""
+}"
+overheating_004.csv,overheating,overheating,1,0,temperature rapidly increasing by 73.74% and current increasing by 4.55% indicate overheating,"{
+  ""fault"": ""overheating"",
+  ""confidence"": 0,
+  ""reasoning"": ""temperature rapidly increasing by 73.74% and current increasing by 4.55% indicate overheating""
+}"
+overheating_005.csv,overheating,overheating,1,0,temperature rapidly increasing by 73.07% and current increasing by 13.01% indicate overheating,"{
+  ""fault"": ""overheating"",
+  ""confidence"": 0,
+  ""reasoning"": ""temperature rapidly increasing by 73.07% and current increasing by 13.01% indicate overheating""
+}"
+overheating_006.csv,overheating,overheating,1,0,"temperature rapidly increasing by 67.11% with a high standard deviation, and current slightly increasing","{
+  ""fault"": ""overheating"",
+  ""confidence"": 0,
+  ""reasoning"": ""temperature rapidly increasing by 67.11% with a high standard deviation, and current slightly increasing""
+}"
+bearing_wear_006.csv,bearing_wear,bearing_wear,1,0,"temperature and vibration are increasing, and current is slightly increasing, which are indicative of bearing wear","{
+  ""fault"": ""bearing_wear"",
+  ""confidence"": 0,
+  ""reasoning"": ""temperature and vibration are increasing, and current is slightly increasing, which are indicative of bearing wear""
+}"
+blockage_003.csv,blockage,blockage,1,0,"flow_rate is decreasing, pressure is dropping, and current is increasing, which are indicative of a blockage","{
+  ""fault"": ""blockage"",
+  ""confidence"": 0,
+  ""reasoning"": ""flow_rate is decreasing, pressure is dropping, and current is increasing, which are indicative of a blockage""
+}"
+normal_004.csv,normal,normal,1,0,"All sensor readings are stable, with no significant increases in temperature, vibration, or current, and no decreases in flow rate or pressure.","{
+  ""fault"": ""normal"",
+  ""confidence"": 0,
+  ""reasoning"": ""All sensor readings are stable, with no significant increases in temperature, vibration, or current, and no decreases in flow rate or pressure.""
+}"
+normal_005.csv,normal,normal,1,0,"All sensor readings are stable, with no significant changes or fluctuations that would indicate a fault.","{
+  ""fault"": ""normal"",
+  ""confidence"": 0,
+  ""reasoning"": ""All sensor readings are stable, with no significant changes or fluctuations that would indicate a fault.""
+}"
+normal_006.csv,normal,overheating,0,0,temperature is increasing and current is increasing rapidly,"{
+  ""fault"": ""overheating"",
+  ""confidence"": 0,
+  ""reasoning"": ""temperature is increasing and current is increasing rapidly""
+}"
+normal_007.csv,normal,bearing_wear,0,0,"temperature and vibration are increasing, which are indicative of bearing wear, while other sensor readings do not strongly suggest alternative faults","{
+  ""fault"": ""bearing_wear"",
+  ""confidence"": 0,
+  ""reasoning"": ""temperature and vibration are increasing, which are indicative of bearing wear, while other sensor readings do not strongly suggest alternative faults""
+}"
+blockage_004.csv,blockage,bearing_wear,0,0,"temperature is increasing, vibration is slowly decreasing but was higher at the start, and current is slightly increasing, which are indicative of bearing wear","{
+  ""fault"": ""bearing_wear"",
+  ""confidence"": 0,
+  ""reasoning"": ""temperature is increasing, vibration is slowly decreasing but was higher at the start, and current is slightly increasing, which are indicative of bearing wear""
+}"
+cavitation_002.csv,cavitation,cavitation,1,0,"pressure is dropping and vibration is increasing, which are indicative of cavitation","{
+  ""fault"": ""cavitation"",
+  ""confidence"": 0,
+  ""reasoning"": ""pressure is dropping and vibration is increasing, which are indicative of cavitation""
+}"
+cavitation_003.csv,cavitation,cavitation,1,0,"pressure is dropping, flow_rate is decreasing and vibration is fluctuating, which are indicative of cavitation","{
+  ""fault"": ""cavitation"",
+  ""confidence"": 0,
+  ""reasoning"": ""pressure is dropping, flow_rate is decreasing and vibration is fluctuating, which are indicative of cavitation""
+}"
+blockage_005.csv,blockage,normal,0,0,"All sensor readings are relatively stable, with no significant changes or fluctuations that would indicate a specific fault.","{
+  ""fault"": ""normal"",
+  ""confidence"": 0,
+  ""reasoning"": ""All sensor readings are relatively stable, with no significant changes or fluctuations that would indicate a specific fault.""
+}"
+blockage_006.csv,blockage,normal,0,0,"All sensor readings are relatively stable, with no significant changes or fluctuations that would indicate a specific fault.","{
+  ""fault"": ""normal"",
+  ""confidence"": 0,
+  ""reasoning"": ""All sensor readings are relatively stable, with no significant changes or fluctuations that would indicate a specific fault.""
+}"
+normal_008.csv,normal,normal,1,0,"All sensor readings are relatively stable, with no significant changes or fluctuations that would indicate a specific fault.","{
+  ""fault"": ""normal"",
+  ""confidence"": 0,
+  ""reasoning"": ""All sensor readings are relatively stable, with no significant changes or fluctuations that would indicate a specific fault.""
+}"
+bearing_wear_007.csv,bearing_wear,bearing_wear,1,0,"temperature and vibration are increasing, which are indicative of bearing wear, while other sensor readings do not strongly suggest alternative faults","{
+  ""fault"": ""bearing_wear"",
+  ""confidence"": 0,
+  ""reasoning"": ""temperature and vibration are increasing, which are indicative of bearing wear, while other sensor readings do not strongly suggest alternative faults""
+}"
+blockage_007.csv,blockage,cavitation,0,0,"pressure is dropping and oscillating (7.59% decrease), which is a key indicator of cavitation, and despite some other sensor fluctuations, this symptom is most closely aligned with cavitation","{
+  ""fault"": ""cavitation"",
+  ""confidence"": 0,
+  ""reasoning"": ""pressure is dropping and oscillating (7.59% decrease), which is a key indicator of cavitation, and despite some other sensor fluctuations, this symptom is most closely aligned with cavitation""
+}"
+cavitation_004.csv,cavitation,cavitation,1,0,"pressure is dropping (12.02% decrease) and flow_rate is slightly increasing, but vibration spikes are not present, however, the pressure drop is a strong indicator of cavitation","{
+  ""fault"": ""cavitation"",
+  ""confidence"": 0,
+  ""reasoning"": ""pressure is dropping (12.02% decrease) and flow_rate is slightly increasing, but vibration spikes are not present, however, the pressure drop is a strong indicator of cavitation""
+}"
+normal_009.csv,normal,blockage,0,0,"flow_rate is decreasing, pressure is dropping, and current is increasing, which are all indicative of a blockage","{
+  ""fault"": ""blockage"",
+  ""confidence"": 0,
+  ""reasoning"": ""flow_rate is decreasing, pressure is dropping, and current is increasing, which are all indicative of a blockage""
+}"
+overheating_007.csv,overheating,overheating,1,0,temperature rapidly increasing by 69.14% with a high standard deviation,"{
+  ""fault"": ""overheating"",
+  ""confidence"": 0,
+  ""reasoning"": ""temperature rapidly increasing by 69.14% with a high standard deviation""
+}"
+overheating_008.csv,overheating,overheating,1,0,"temperature rapidly increasing by 73.99% with a mean of 80.016, and current increasing by 11.66% indicate overheating","{
+  ""fault"": ""overheating"",
+  ""confidence"": 0,
+  ""reasoning"": ""temperature rapidly increasing by 73.99% with a mean of 80.016, and current increasing by 11.66% indicate overheating""
+}"
+overheating_009.csv,overheating,cavitation,0,0,"pressure is dropping, flow_rate is decreasing, and vibration is increasing, which are indicative of cavitation","{
+  ""fault"": ""cavitation"",
+  ""confidence"": 0,
+  ""reasoning"": ""pressure is dropping, flow_rate is decreasing, and vibration is increasing, which are indicative of cavitation""
+}"
+normal_010.csv,normal,normal,1,0,"all sensor readings are relatively stable, with no significant changes or fluctuations that would indicate a specific fault","{
+  ""fault"": ""normal"",
+  ""confidence"": 0,
+  ""reasoning"": ""all sensor readings are relatively stable, with no significant changes or fluctuations that would indicate a specific fault""
+}"
+cavitation_005.csv,cavitation,normal,0,0,"all sensor readings are relatively stable, with no significant indicators of bearing wear, cavitation, overheating, or blockage","{
+  ""fault"": ""normal"",
+  ""confidence"": 0,
+  ""reasoning"": ""all sensor readings are relatively stable, with no significant indicators of bearing wear, cavitation, overheating, or blockage""
+}"
+overheating_010.csv,overheating,overheating,1,0,temperature rapidly increasing by 81.81% with a high standard deviation,"{
+  ""fault"": ""overheating"",
+  ""confidence"": 0,
+  ""reasoning"": ""temperature rapidly increasing by 81.81% with a high standard deviation""
+}"
+blockage_008.csv,blockage,normal,0,0,"all sensor readings are relatively stable, with no significant indicators of bearing wear, cavitation, overheating, or blockage","{
+  ""fault"": ""normal"",
+  ""confidence"": 0,
+  ""reasoning"": ""all sensor readings are relatively stable, with no significant indicators of bearing wear, cavitation, overheating, or blockage""
+}"
+cavitation_006.csv,cavitation,normal,0,0,"All sensor readings are stable, with no significant changes or fluctuations that would indicate a specific fault.","{
+  ""fault"": ""normal"",
+  ""confidence"": 0,
+  ""reasoning"": ""All sensor readings are stable, with no significant changes or fluctuations that would indicate a specific fault.""
+}"
+bearing_wear_008.csv,bearing_wear,cavitation,0,0,"pressure is dropping, vibration is increasing with spikes, and flow_rate is decreasing, which are all indicative of cavitation","{
+  ""fault"": ""cavitation"",
+  ""confidence"": 0,
+  ""reasoning"": ""pressure is dropping, vibration is increasing with spikes, and flow_rate is decreasing, which are all indicative of cavitation""
+}"
+cavitation_007.csv,cavitation,cavitation,1,0,"pressure is dropping, flow_rate is decreasing and vibration is fluctuating, which are indicative of cavitation","{
+  ""fault"": ""cavitation"",
+  ""confidence"": 0,
+  ""reasoning"": ""pressure is dropping, flow_rate is decreasing and vibration is fluctuating, which are indicative of cavitation""
+}"
+cavitation_008.csv,cavitation,cavitation,1,0,"pressure is oscillating or dropping (12.68% decrease), vibration has strong fluctuations (4.18% increase), and flow_rate is decreasing (1.13% decrease), which are indicative of cavitation","{
+  ""fault"": ""cavitation"",
+  ""confidence"": 0,
+  ""reasoning"": ""pressure is oscillating or dropping (12.68% decrease), vibration has strong fluctuations (4.18% increase), and flow_rate is decreasing (1.13% decrease), which are indicative of cavitation""
+}"
+blockage_009.csv,blockage,overheating,0,0,"temperature is stable but current is increasing rapidly, which is a key indicator of overheating","{
+  ""fault"": ""overheating"",
+  ""confidence"": 0,
+  ""reasoning"": ""temperature is stable but current is increasing rapidly, which is a key indicator of overheating""
+}"
+blockage_010.csv,blockage,blockage,1,0,"flow_rate is decreasing, pressure is dropping, and current is increasing, which are indicative of a blockage","{
+  ""fault"": ""blockage"",
+  ""confidence"": 0,
+  ""reasoning"": ""flow_rate is decreasing, pressure is dropping, and current is increasing, which are indicative of a blockage""
+}"
+cavitation_009.csv,cavitation,cavitation,1,0,"pressure is dropping (pct_change=-15.17%) and vibration is increasing (pct_change=44.51%), which are indicative of cavitation","{
+  ""fault"": ""cavitation"",
+  ""confidence"": 0,
+  ""reasoning"": ""pressure is dropping (pct_change=-15.17%) and vibration is increasing (pct_change=44.51%), which are indicative of cavitation""
+}"
+bearing_wear_009.csv,bearing_wear,bearing_wear,1,0,"temperature and vibration are increasing, which are indicative of bearing wear, while other symptoms do not strongly suggest alternative faults","{
+  ""fault"": ""bearing_wear"",
+  ""confidence"": 0,
+  ""reasoning"": ""temperature and vibration are increasing, which are indicative of bearing wear, while other symptoms do not strongly suggest alternative faults""
+}"
+cavitation_010.csv,cavitation,cavitation,1,0,"pressure is dropping and flow_rate is decreasing, which are indicative of cavitation","{
+  ""fault"": ""cavitation"",
+  ""confidence"": 0,
+  ""reasoning"": ""pressure is dropping and flow_rate is decreasing, which are indicative of cavitation""
+}"
+bearing_wear_010.csv,bearing_wear,cavitation,0,0,"pressure is dropping, vibration is spiking, and flow_rate is not significantly increasing, which are indicative of cavitation","{
+  ""fault"": ""cavitation"",
+  ""confidence"": 0,
+  ""reasoning"": ""pressure is dropping, vibration is spiking, and flow_rate is not significantly increasing, which are indicative of cavitation""
+}"

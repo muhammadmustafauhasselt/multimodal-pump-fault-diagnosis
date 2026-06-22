@@ -1,0 +1,251 @@
+filename,ground_truth,prediction,correct,confidence,reasoning,image_path,raw_response
+normal_001.csv,normal,normal,1,0.9,All sensors are stable with no significant trends or fluctuations.,E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\normal_001.png,"{
+  ""fault"": ""normal"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""All sensors are stable with no significant trends or fluctuations.""
+}"
+blockage_001.csv,blockage,blockage,1,0.9,"Flow_rate decreasing, pressure dropping, current increasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\blockage_001.png,"{
+  ""fault"": ""blockage"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Flow_rate decreasing, pressure dropping, current increasing.""
+}"
+bearing_wear_001.csv,bearing_wear,bearing_wear,1,0.9,"Temperature, vibration, and current are gradually increasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\bearing_wear_001.png,"{
+  ""fault"": ""bearing_wear"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Temperature, vibration, and current are gradually increasing.""
+}"
+blockage_002.csv,blockage,blockage,1,0.9,"Flow_rate decreasing, pressure dropping, current increasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\blockage_002.png,"{
+  ""fault"": ""blockage"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Flow_rate decreasing, pressure dropping, current increasing.""
+}"
+overheating_001.csv,overheating,overheating,1,0.9,Temperature and current are rapidly increasing.,E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\overheating_001.png,"{
+  ""fault"": ""overheating"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Temperature and current are rapidly increasing.""
+}"
+overheating_002.csv,overheating,overheating,1,0.9,Temperature and current are rapidly increasing.,E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\overheating_002.png,"{
+  ""fault"": ""overheating"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Temperature and current are rapidly increasing.""
+}"
+normal_002.csv,normal,normal,1,0.9,All sensors show stable patterns without significant fluctuations.,E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\normal_002.png,"{
+  ""fault"": ""normal"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""All sensors show stable patterns without significant fluctuations.""
+}"
+cavitation_001.csv,cavitation,cavitation,1,0.9,"Pressure oscillating, vibration fluctuating, flow_rate decreasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\cavitation_001.png,"{
+  ""fault"": ""cavitation"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Pressure oscillating, vibration fluctuating, flow_rate decreasing.""
+}"
+normal_003.csv,normal,normal,1,0.9,All sensors show stable patterns without significant fluctuations.,E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\normal_003.png,"{
+  ""fault"": ""normal"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""All sensors show stable patterns without significant fluctuations.""
+}"
+bearing_wear_002.csv,bearing_wear,bearing_wear,1,0.9,"Temperature, vibration, and current are gradually increasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\bearing_wear_002.png,"{
+  ""fault"": ""bearing_wear"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Temperature, vibration, and current are gradually increasing.""
+}"
+bearing_wear_003.csv,bearing_wear,bearing_wear,1,0.9,"Temperature, vibration, and current are slowly increasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\bearing_wear_003.png,"{
+  ""fault"": ""bearing_wear"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Temperature, vibration, and current are slowly increasing.""
+}"
+overheating_003.csv,overheating,overheating,1,0.9,Temperature and current are rapidly increasing.,E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\overheating_003.png,"{
+  ""fault"": ""overheating"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Temperature and current are rapidly increasing.""
+}"
+bearing_wear_004.csv,bearing_wear,bearing_wear,1,0.9,"Temperature, vibration, and current are gradually increasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\bearing_wear_004.png,"{
+  ""fault"": ""bearing_wear"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Temperature, vibration, and current are gradually increasing.""
+}"
+bearing_wear_005.csv,bearing_wear,bearing_wear,1,0.9,"Temperature, vibration, and current are gradually increasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\bearing_wear_005.png,"{
+  ""fault"": ""bearing_wear"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Temperature, vibration, and current are gradually increasing.""
+}"
+overheating_004.csv,overheating,overheating,1,0.9,Temperature and current are rapidly increasing.,E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\overheating_004.png,"{
+  ""fault"": ""overheating"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Temperature and current are rapidly increasing.""
+}"
+overheating_005.csv,overheating,overheating,1,0.9,Temperature and current are rapidly increasing.,E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\overheating_005.png,"{
+  ""fault"": ""overheating"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Temperature and current are rapidly increasing.""
+}"
+overheating_006.csv,overheating,overheating,1,0.9,Temperature and current are rapidly increasing.,E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\overheating_006.png,"{
+  ""fault"": ""overheating"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Temperature and current are rapidly increasing.""
+}"
+bearing_wear_006.csv,bearing_wear,bearing_wear,1,0.9,"Temperature, vibration, and current are gradually increasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\bearing_wear_006.png,"{
+  ""fault"": ""bearing_wear"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Temperature, vibration, and current are gradually increasing.""
+}"
+blockage_003.csv,blockage,blockage,1,0.9,"Flow_rate decreasing, pressure dropping, current increasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\blockage_003.png,"{
+  ""fault"": ""blockage"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Flow_rate decreasing, pressure dropping, current increasing.""
+}"
+normal_004.csv,normal,normal,1,0.95,All sensors show stable patterns without significant fluctuations.,E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\normal_004.png,"{
+  ""fault"": ""normal"",
+  ""confidence"": 0.95,
+  ""reasoning"": ""All sensors show stable patterns without significant fluctuations.""
+}"
+normal_005.csv,normal,normal,1,0.9,All sensors show stable patterns without significant fluctuations.,E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\normal_005.png,"{
+  ""fault"": ""normal"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""All sensors show stable patterns without significant fluctuations.""
+}"
+normal_006.csv,normal,normal,1,0.9,All sensors show stable patterns without significant fluctuations.,E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\normal_006.png,"{
+  ""fault"": ""normal"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""All sensors show stable patterns without significant fluctuations.""
+}"
+normal_007.csv,normal,normal,1,0.9,All sensors show stable patterns without significant fluctuations.,E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\normal_007.png,"{
+  ""fault"": ""normal"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""All sensors show stable patterns without significant fluctuations.""
+}"
+blockage_004.csv,blockage,blockage,1,0.9,"Flow_rate decreasing, pressure dropping, current increasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\blockage_004.png,"{
+  ""fault"": ""blockage"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Flow_rate decreasing, pressure dropping, current increasing.""
+}"
+cavitation_002.csv,cavitation,cavitation,1,0.9,"Pressure drops, vibration fluctuates, flow_rate decreases.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\cavitation_002.png,"{
+  ""fault"": ""cavitation"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Pressure drops, vibration fluctuates, flow_rate decreases.""
+}"
+cavitation_003.csv,cavitation,cavitation,1,0.9,"Pressure oscillating, vibration fluctuating, flow_rate decreasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\cavitation_003.png,"{
+  ""fault"": ""cavitation"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Pressure oscillating, vibration fluctuating, flow_rate decreasing.""
+}"
+blockage_005.csv,blockage,blockage,1,0.9,"Flow_rate decreasing, pressure dropping, current increasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\blockage_005.png,"{
+  ""fault"": ""blockage"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Flow_rate decreasing, pressure dropping, current increasing.""
+}"
+blockage_006.csv,blockage,blockage,1,0.9,"Flow_rate decreasing, pressure dropping, current increasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\blockage_006.png,"{
+  ""fault"": ""blockage"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Flow_rate decreasing, pressure dropping, current increasing.""
+}"
+normal_008.csv,normal,normal,1,0.9,All sensors show stable patterns without significant fluctuations.,E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\normal_008.png,"{
+  ""fault"": ""normal"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""All sensors show stable patterns without significant fluctuations.""
+}"
+bearing_wear_007.csv,bearing_wear,bearing_wear,1,0.9,"Temperature, vibration, and current are gradually increasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\bearing_wear_007.png,"{
+  ""fault"": ""bearing_wear"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Temperature, vibration, and current are gradually increasing.""
+}"
+blockage_007.csv,blockage,blockage,1,0.9,"Flow_rate decreasing, pressure dropping, current increasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\blockage_007.png,"{
+  ""fault"": ""blockage"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Flow_rate decreasing, pressure dropping, current increasing.""
+}"
+cavitation_004.csv,cavitation,cavitation,1,0.9,"Pressure drops, vibration fluctuates, flow_rate decreases.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\cavitation_004.png,"{
+  ""fault"": ""cavitation"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Pressure drops, vibration fluctuates, flow_rate decreases.""
+}"
+normal_009.csv,normal,normal,1,0.9,All sensors are stable with no significant fluctuations.,E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\normal_009.png,"{
+  ""fault"": ""normal"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""All sensors are stable with no significant fluctuations.""
+}"
+overheating_007.csv,overheating,overheating,1,0.9,Temperature and current are rapidly increasing.,E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\overheating_007.png,"{
+  ""fault"": ""overheating"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Temperature and current are rapidly increasing.""
+}"
+overheating_008.csv,overheating,overheating,1,0.9,Temperature and current are rapidly increasing.,E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\overheating_008.png,"{
+  ""fault"": ""overheating"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Temperature and current are rapidly increasing.""
+}"
+overheating_009.csv,overheating,overheating,1,0.9,Temperature and current are rapidly increasing.,E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\overheating_009.png,"{
+  ""fault"": ""overheating"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Temperature and current are rapidly increasing.""
+}"
+normal_010.csv,normal,normal,1,0.9,All sensors show stable patterns without significant fluctuations.,E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\normal_010.png,"{
+  ""fault"": ""normal"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""All sensors show stable patterns without significant fluctuations.""
+}"
+cavitation_005.csv,cavitation,cavitation,1,0.9,"Pressure oscillating, vibration fluctuating, flow_rate decreasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\cavitation_005.png,"{
+  ""fault"": ""cavitation"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Pressure oscillating, vibration fluctuating, flow_rate decreasing.""
+}"
+overheating_010.csv,overheating,overheating,1,0.9,Temperature and current are rapidly increasing.,E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\overheating_010.png,"{
+  ""fault"": ""overheating"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Temperature and current are rapidly increasing.""
+}"
+blockage_008.csv,blockage,blockage,1,0.9,"Flow_rate decreasing, pressure dropping, current increasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\blockage_008.png,"{
+  ""fault"": ""blockage"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Flow_rate decreasing, pressure dropping, current increasing.""
+}"
+cavitation_006.csv,cavitation,cavitation,1,0.9,"Pressure oscillating, vibration fluctuating, flow_rate decreasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\cavitation_006.png,"{
+  ""fault"": ""cavitation"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Pressure oscillating, vibration fluctuating, flow_rate decreasing.""
+}"
+bearing_wear_008.csv,bearing_wear,bearing_wear,1,0.9,"Temperature, vibration, and current are gradually increasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\bearing_wear_008.png,"{
+  ""fault"": ""bearing_wear"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Temperature, vibration, and current are gradually increasing.""
+}"
+cavitation_007.csv,cavitation,cavitation,1,0.9,"Pressure oscillating, vibration fluctuating, and flow_rate decreasing indicate cavitation.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\cavitation_007.png,"{
+  ""fault"": ""cavitation"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Pressure oscillating, vibration fluctuating, and flow_rate decreasing indicate cavitation.""
+}"
+cavitation_008.csv,cavitation,cavitation,1,0.9,"Pressure oscillating, vibration fluctuating, and flow_rate decreasing indicate cavitation.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\cavitation_008.png,"{
+  ""fault"": ""cavitation"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Pressure oscillating, vibration fluctuating, and flow_rate decreasing indicate cavitation.""
+}"
+blockage_009.csv,blockage,blockage,1,0.9,"Flow_rate decreasing, pressure dropping, current increasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\blockage_009.png,"{
+  ""fault"": ""blockage"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Flow_rate decreasing, pressure dropping, current increasing.""
+}"
+blockage_010.csv,blockage,blockage,1,0.9,"Flow_rate decreasing, pressure dropping, current increasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\blockage_010.png,"{
+  ""fault"": ""blockage"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Flow_rate decreasing, pressure dropping, current increasing.""
+}"
+cavitation_009.csv,cavitation,cavitation,1,0.9,"Pressure drops, vibration fluctuates, flow_rate decreases.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\cavitation_009.png,"{
+  ""fault"": ""cavitation"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Pressure drops, vibration fluctuates, flow_rate decreases.""
+}"
+bearing_wear_009.csv,bearing_wear,bearing_wear,1,0.9,"Temperature, vibration, and current are gradually increasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\bearing_wear_009.png,"{
+  ""fault"": ""bearing_wear"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Temperature, vibration, and current are gradually increasing.""
+}"
+cavitation_010.csv,cavitation,cavitation,1,0.9,"Pressure oscillating, vibration fluctuating, flow_rate decreasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\cavitation_010.png,"{
+  ""fault"": ""cavitation"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Pressure oscillating, vibration fluctuating, flow_rate decreasing.""
+}"
+bearing_wear_010.csv,bearing_wear,bearing_wear,1,0.9,"Temperature, vibration, and current are gradually increasing.",E:\Thesis\TS-SYNTHETIC-PIPELINE\results\image_based_experiment\plots\bearing_wear_010.png,"{
+  ""fault"": ""bearing_wear"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Temperature, vibration, and current are gradually increasing.""
+}"
